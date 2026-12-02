@@ -32,6 +32,12 @@
       live: true
     },
     {
+      name: "WigiDash VoiceMeeter Plugin",
+      repo: "wigidash-voicemeeter-plugin",
+      summary: "Plugin for WigiDash to utilize VoiceMeeter APIs for microphone status, muting and unmuting.",
+      live: true
+    },
+    {
       name: "PowerShell helpdesk toolkit",
       repo: "powershell-helpdesk-toolkit",
       summary: "Small, documented support scripts with -WhatIf, a handover note formatter, and a lab-only safety note.",
